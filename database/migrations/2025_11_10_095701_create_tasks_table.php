@@ -13,7 +13,7 @@ return new class extends Migration
             $table->id();
             $table->string('title');
             $table->longText('description');
-            $table->string('status')->default('Не выполнено');
+            $table->string('status');
             $table->timestamps();
         });
     }

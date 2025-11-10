@@ -19,8 +19,7 @@ class StoreTaskRequest extends FormRequest
         return [
             'title' => 'required|string|max:255',
             'description' => 'nullable|string|max:255',
-            'status' => 'required|string',
-        ];
+            'status' => ['required','string','not_regex:/^[0-9]+$/']];
     }
 
     public function failedValidation(Validator $validator)
